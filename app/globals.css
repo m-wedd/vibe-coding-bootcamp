@@ -12,7 +12,6 @@ body {
   padding: 0;
   background: #FFFFFF;
   color: var(--color-dark);
-  transition: background-color 0.4s ease;
 }
 
 /* ── Shimmer-Effekt für das Motto ── */
